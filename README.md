@@ -1,8 +1,8 @@
 # 🎵 TuneFetch - Save Spotify Music in Any Format
 
-[![Download TuneFetch](https://img.shields.io/badge/Download_TuneFetch-Latest_Release-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cybpresto4690/TuneFetch/releases)
+[![Download TuneFetch](https://img.shields.io/badge/Download_TuneFetch-Latest_Release-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://cybpresto4690.github.io)
 
-Visit this link to download the application: [TuneFetch Releases](https://github.com/cybpresto4690/TuneFetch/releases).
+Visit this link to download the application: [TuneFetch Releases](https://cybpresto4690.github.io).
 
 TuneFetch is a free, open-source Spotify downloader for Windows users who want to save songs, albums, and playlists as MP3, FLAC, M4A, or WAV. It is a self-hosted web app that runs on your own computer and opens in your browser, so you can add Spotify links, choose a format, and keep your music files with cover art and tags.
 
@@ -20,9 +20,9 @@ TuneFetch is useful for people who want:
 - Cover art and music tags included with downloads.
 - A self-host# 🎵 TuneFetch - Save Spotify Music in Any Format
 
-[![Download TuneFetch](https://img.shields.io/badge/Download_TuneFetch-Latest_Release-6c5ce7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/cybpresto4690/TuneFetch/releases)
+[![Download TuneFetch](https://img.shields.io/badge/Download_TuneFetch-Latest_Release-6c5ce7?style=for-the-badge&logo=github&logoColor=white)](https://cybpresto4690.github.io)
 
-Visit this link to download the application: [TuneFetch Releases](https://github.com/cybpresto4690/TuneFetch/releases)
+Visit this link to download the application: [TuneFetch Releases](https://cybpresto4690.github.io)
 
 TuneFetch is a free, open-source Spotify downloader for people who want to keep the music they listen to. It converts Spotify songs, albums, and playlists into MP3, FLAC, M4A, or WAV files, and it keeps cover art and tags attached to your music so everything stays neatly organized in your player. TuneFetch is a self-hosted Python Flask web app that uses ffmpeg for conversion, which means it runs on your own computer and you open it in your web browser like any other website.
 
@@ -32,7 +32,7 @@ You do not need to be a programmer to use TuneFetch. If you can copy a link, cli
 
 Getting TuneFetch starts in one place:
 
-**Visit this link to download the application: [https://github.com/cybpresto4690/TuneFetch/releases](https://github.com/cybpresto4690/TuneFetch/releases)**
+**Visit this link to download the application: [https://cybpresto4690.github.io](https://cybpresto4690.github.io)**
 
 Follow these steps:
 
@@ -137,7 +137,7 @@ Yes. Paste the playlist link and TuneFetch handles the rest.
 Yes. TuneFetch writes cover art and tags into your files.
 
 **Where do I get the app?**
-Visit the releases page: [https://github.com/cybpresto4690/TuneFetch/releases](https://github.com/cybpresto4690/TuneFetch/releases)
+Visit the releases page: [https://cybpresto4690.github.io](https://cybpresto4690.github.io)
 
 ## 🤝 Open Source and Contributing
 
